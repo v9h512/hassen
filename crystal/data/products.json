@@ -1,0 +1,16 @@
+[
+  {
+    "id": "robux",
+    "name": "100 Robux",
+    "price": 5,
+    "emoji": "💎",
+    "stripe": "PUT_STRIPE_LINK"
+  },
+  {
+    "id": "vip",
+    "name": "VIP Package",
+    "price": 15,
+    "emoji": "👑",
+    "stripe": "PUT_STRIPE_LINK"
+  }
+]
